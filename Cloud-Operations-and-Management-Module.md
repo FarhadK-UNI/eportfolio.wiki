@@ -1,7 +1,0 @@
-## Cloud Operations and Management Module
-
-Welcome to the Cloud Operations and Management module, part of the MSc Enterprise IT Management program. Over the next 12 weeks, you will embark on an exciting journey through the world of cloud computing, exploring both foundational principles and cutting-edge technologies that define today’s cloud infrastructure. This module is designed to not only provide you with theoretical knowledge but also offer hands-on practical experience in implementing, managing, and optimising cloud environments.
-
-Throughout this course, you will work individually and as part of a team on projects that simulate real-world scenarios, allowing you to apply the concepts you learn to actual cloud systems. From designing cloud architectures to exploring the future of AI in cloud computing, you will gain the skills necessary to excel in the evolving IT landscape. Your engagement in discussions, activities, and assessments will be crucial to your success in this module.
-
-We encourage you to actively participate in all aspects of the module and to make the most of the opportunities to interact with your peers and instructors. We are excited to support you on this journey towards becoming cloud computing professionals and look forward to your contributions to this dynamic and growing field.
